@@ -1,0 +1,50 @@
+{
+  "term": "Fall",
+  "year": "2010",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Literature",
+      "Comparative Literature"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Fiction"
+    ]
+  ],
+  "legacy_uid": "a672ca75-6e5f-4d5b-b54f-30c39c1a3c04",
+  "instructors": {
+    "content": [
+      "fe4110cd-7c20-ed6a-db14-6f6090300f3a"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "773953de-8062-5bd2-b283-9bd1f54b211a",
+    "website": "21l-430-popular-culture-and-narrative-literature-comics-and-culture-fall-2010"
+  },
+  "course_title": "Popular Culture and Narrative: Literature, Comics, and Culture",
+  "course_description": "In this course, we will investigate popular culture and narrative by focusing on the relationship between literary texts and comics. Several questions shape the syllabus and provide a framework for approaching the course materials: How do familiar aspects of comics trace their origins to literary texts and broader cultural concerns? How have classic comics gone on to influence literary fiction? In what ways do contemporary graphic narratives bring a new kind of seriousness of purpose to comics, blurring what's left of the boundaries between the highbrow and the lowbrow? Readings and materials for the course range from the nineteenth century to the present, and include novels, short stories, essays, older and newer comics, and some older and newer films. Expectations include diligent reading, active participation, occasional discussion leading, and two papers.\n",
+  "department_numbers": [
+    "21L",
+    "WGS",
+    "CMS-W"
+  ],
+  "extra_course_numbers": "WGS.492,CMS.920",
+  "primary_course_number": "21L.430",
+  "course_image_thumbnail": {
+    "content": "af366d2d-ae31-a4b0-2df5-020144371379",
+    "website": "21l-430-popular-culture-and-narrative-literature-comics-and-culture-fall-2010"
+  },
+  "learning_resource_types": [
+    "Written Assignments"
+  ],
+  "site_uid": "d02d6f3f-5458-41ae-b6f9-c1b367ef4f55",
+  "site_short_id": "21l.430-fall-2010",
+  "site_url_path": "courses/21l-430-popular-culture-and-narrative-literature-comics-and-culture-fall-2010",
+  "title": "Course Metadata"
+}
